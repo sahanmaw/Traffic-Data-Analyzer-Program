@@ -6,9 +6,7 @@ A Python-based traffic analytics tool that processes traffic datasets, generates
 - Traffic volume analysis
 - Statistical reporting
 - Histogram visualizations
-- Input validation
-- Multi-junction traffic comparison
-
+  
 ## Technologies
 - Python
 - Tkinter (GUI Visualization)
